@@ -1,5 +1,7 @@
 # TITAN Ops Monitor
 
+[![CI](https://github.com/AlexC3105/TITAN/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AlexC3105/TITAN/actions/workflows/ci.yml)
+
 TITAN is a local-first operational intelligence and decision-support prototype for the Tampa Bay region of Florida
 (Hillsborough, Pinellas, Pasco and Manatee counties). It brings together public NOAA data on weather, alerts, tropical
 systems, airport conditions, coastal water levels and radar, shows the source and age of every item, and assesses
