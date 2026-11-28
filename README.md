@@ -156,6 +156,14 @@ Settings has a demonstration mode for presentations when nothing notable is happ
 recorded past NOAA products (including an NHC forecast cone), labels each one as a historical sample, keeps a banner
 on screen and switches off on reload. Nothing in demonstration mode is invented.
 
+## Performance
+
+One optimization pass cut first-load transfer by 62 to 72 % and simulated mobile first paint by 49 to 59 %. Dashboard
+went from 1,546 KiB and 11.6 s to 431 KiB and 4.7 s. The changes were compression, on-demand map loading and a smaller
+service worker precache (1,544 KiB to about 411 KiB). These are lab measurements on one machine with Lighthouse's
+simulated mobile throttling. Map pages are still the heaviest on slow phones. Details:
+[docs/performance.md](docs/performance.md).
+
 ## Automated validation
 
 ```bash
@@ -198,8 +206,8 @@ Accepted risks, dependency advisories and review status: [docs/security.md](docs
 - **Public services** have no service guarantees. Each failure is shown as such.
 - **Accessibility** is checked with automated rules and keyboard tests only. No screen reader testing has been done,
   and no WCAG conformance is claimed. See [docs/accessibility.md](docs/accessibility.md).
-- **Performance** was measured on one machine with simulated throttling. Map pages are heavier on slow phones. See
-  [docs/performance.md](docs/performance.md).
+- **Performance** was measured on one machine with simulated throttling, not on real devices. Map pages are heavier
+  on slow phones. See [docs/performance.md](docs/performance.md).
 - **Build tooling** has two moderate advisories, in the service worker generator only (see
   [docs/security.md](docs/security.md)).
 
