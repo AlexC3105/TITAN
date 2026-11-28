@@ -2,7 +2,7 @@
 //
 // Input reconciliation checks: the data states and freshness rules the
 // intelligence engine relies on.
-import { afterEach, beforeEach, describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { cleanup, render, screen } from '@testing-library/react'
 import { dataState } from '@/services/dataState'
 import { useFeedStore } from '@/stores/useFeedStore'
@@ -13,7 +13,7 @@ import { AirportsPanel } from '@/components/AirportsPanel'
 import { normalizeAlerts } from '@shared/sources/nws.ts'
 import { TAMPA_BAY } from '@shared/regions.ts'
 import { SOURCES } from '@shared/sources/catalog.ts'
-import { HOUR, MIN, airports, alert, alerts, envelope } from '../../test/intelInput'
+import { HOUR, MIN, NOW, airports, alert, alerts, envelope } from '../../test/intelInput'
 
 beforeEach(() => {
   useFeedStore.setState(useFeedStore.getInitialState(), true)
@@ -79,15 +79,35 @@ describe('per-item freshness and alert expiry at display time', () => {
     expect(document.body.textContent).toMatch(/1 expired since retrieval/)
   })
 
-  it('marks an individual stale airport even when the feed itself is fresh', () => {
+  // The airport fixtures are anchored to the recorded timestamp NOW, so the clock is pinned
+  // relative to NOW (only Date is faked, and real timers are restored after each case).
+  const renderAirportsAt = (clock: number) => {
+    vi.useFakeTimers({ toFake: ['Date'] })
+    vi.setSystemTime(clock)
     const env = airports()
-    env.data[1] = { ...env.data[1], observedAt: new Date(Date.now() - 3 * HOUR).toISOString() }
-    useFeedStore.setState({ results: { ...useFeedStore.getState().results, airports: { ...envelope(env.data, { kind: 'observation', source: SOURCES.awc, sourceTime: new Date(Date.now() - 20 * MIN).toISOString() }), regionId: 'tampa-bay' } } })
+    env.data[1] = { ...env.data[1], observedAt: new Date(clock - 3 * HOUR).toISOString() }
+    useFeedStore.setState({ results: { ...useFeedStore.getState().results, airports: { ...envelope(env.data, { kind: 'observation', source: SOURCES.awc, sourceTime: new Date(clock - 20 * MIN).toISOString() }), regionId: 'tampa-bay' } } })
     render(<AirportsPanel />)
-    // Both layouts (table for wider screens, cards for narrow ones) mark the stale airport, and only it.
-    const [row, card] = [screen.getAllByText('KPIE').find((e) => e.closest('tr'))!.closest('tr')!, screen.getAllByText('KPIE').find((e) => e.closest('li'))!.closest('li')!]
-    expect(row.textContent).toContain('(stale)')
-    expect(card.textContent).toContain('(stale)')
-    for (const el of screen.getAllByText('KTPA')) expect((el.closest('tr') ?? el.closest('li'))!.textContent).not.toContain('(stale)')
+    const layouts = (icao: string) => screen.getAllByText(icao).map((el) => (el.closest('tr') ?? el.closest('li'))!)
+    return { kpie: layouts('KPIE'), ktpa: layouts('KTPA') }
+  }
+
+  afterEach(() => {
+    vi.useRealTimers()
+  })
+
+  it('marks an individual stale airport even when the feed itself is fresh', () => {
+    // Several pinned clock values, so the result never depends on the real system date.
+    for (const clock of [NOW, NOW + 30 * MIN, NOW + 90 * MIN]) {
+      const { kpie, ktpa } = renderAirportsAt(clock)
+      // Both layouts (table for wider screens, cards for narrow ones) mark the stale airport, and only it.
+      expect(kpie).toHaveLength(2)
+      for (const el of kpie) expect(el.textContent).toContain('(stale)')
+      for (const el of ktpa) expect(el.textContent).not.toContain('(stale)')
+      cleanup()
+    }
+    // The two-hour limit is unchanged: KTPA, observed 20 minutes before NOW, is 2 h 1 min old here.
+    const late = renderAirportsAt(NOW + 101 * MIN)
+    for (const el of [...late.kpie, ...late.ktpa]) expect(el.textContent).toContain('(stale)')
   })
 })
