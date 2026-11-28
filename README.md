@@ -1,5 +1,19 @@
 # TITAN Ops Monitor
 
+## Proprietary Software | Source Visible
+
+**All rights reserved.**
+
+This repository is provided solely for professional evaluation, technical review and portfolio demonstration.
+
+Source visibility does not constitute an open-source license or grant general permission to reuse the software.
+
+Copying, modification, redistribution, creation of derivative works, commercial use and deployment require prior written authorization from the copyright holder, except where permitted by applicable law, existing license rights or GitHub's Terms of Service.
+
+Third-party components remain subject to their respective licenses.
+
+See [LICENSE](LICENSE) for applicable terms.
+
 [![CI](https://github.com/AlexC3105/TITAN/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AlexC3105/TITAN/actions/workflows/ci.yml)
 
 TITAN is a local-first operational intelligence and decision-support prototype for the Tampa Bay region of Florida
@@ -215,7 +229,7 @@ Accepted risks, dependency advisories and review status: [docs/security.md](docs
 
 ## License and attribution
 
-Code: MIT, see [LICENSE](LICENSE).
+Code and documentation: proprietary software, source visible, all rights reserved. © 2026 Alexandr Climenco (AlexC3105). See [LICENSE](LICENSE). Versions up to and including commit `d041665` were published under the MIT License and remain available under those terms. The current terms apply to later versions.
 
 Data and tiles:
 - Weather observations, forecasts and alerts: U.S. National Weather Service.
