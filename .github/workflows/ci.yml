@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Read-only token. The workflow needs no secrets, deploys nothing and never needs a local model.
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # Actions are pinned to full commit SHAs (verified in the official repositories, tag noted for updates).
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          # Same Node.js release as local validation (type stripping needs 22.18 or later). npm comes with it.
+          node-version: 22.23.5
+          cache: npm
+      # Lockfile install without package lifecycle scripts (none are needed: esbuild and fsevents ship prebuilt binaries).
+      - run: npm ci --ignore-scripts
+      - run: npm run typecheck
+      # Unit, integration and server tests. A socket-level guard refuses Ollama and every non-loopback host.
+      - run: npm test
+      - run: npm run build
+      # Headless Chrome against the built app with recorded upstreams and a deterministic model double.
+      - run: npm run e2e
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+      - run: npm audit --omit=dev --audit-level=high

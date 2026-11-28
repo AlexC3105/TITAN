@@ -1,0 +1,48 @@
+{
+  "name": "titan-ops-monitor",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "TITAN: operational awareness for Tampa Bay from public NOAA data, with explicit source and freshness for every item.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "start": "node server/src/main.ts",
+    "typecheck": "tsc -b --noEmit && tsc -p tsconfig.server.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "node scripts/e2e/browser-check.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "maplibre-gl": "^6.20.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.7",
+    "shapefile": "^0.6.6",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^22.20.7",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "@types/shapefile": "^0.6.4",
+    "@vitejs/plugin-react": "^5.2.0",
+    "autoprefixer": "^10.4.20",
+    "axe-core": "^4.14.1",
+    "jsdom": "^25.0.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.13",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

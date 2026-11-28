@@ -1,0 +1,23 @@
+{
+  // Type-check the local backend and the shared contracts exactly as Node runs
+  // them: type stripping only, so no enums, namespaces or parameter properties.
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": false,
+    "verbatimModuleSyntax": true,
+    "erasableSyntaxOnly": true,
+    "resolveJsonModule": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
+  },
+  "include": ["server/src", "shared/regions.ts", "shared/types.ts", "shared/freshness.ts", "shared/sources/*.ts", "shared/intelligence/*.ts", "shared/assistant/*.ts"],
+  "exclude": ["**/*.test.ts"]
+}

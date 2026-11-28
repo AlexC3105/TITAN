@@ -1,0 +1,57 @@
+{
+ "sourceTime": "2026-11-28T03:00:00.000Z",
+ "data": [
+  {
+   "stationId": "8726520",
+   "stationName": "St. Petersburg",
+   "coord": [
+    -82.6269,
+    27.7606
+   ],
+   "observedAt": "2026-11-28T03:00:00.000Z",
+   "observedFt": 2.024,
+   "predictedFt": 1.645,
+   "anomalyFt": 0.379,
+   "quality": "p"
+  },
+  {
+   "stationId": "8726724",
+   "stationName": "Clearwater Beach",
+   "coord": [
+    -82.8317,
+    27.9783
+   ],
+   "observedAt": "2026-11-28T03:00:00.000Z",
+   "observedFt": 2.946,
+   "predictedFt": 2.428,
+   "anomalyFt": 0.518,
+   "quality": "p"
+  },
+  {
+   "stationId": "8726607",
+   "stationName": "Old Port Tampa",
+   "coord": [
+    -82.5528,
+    27.8578
+   ],
+   "observedAt": "2026-11-28T03:00:00.000Z",
+   "observedFt": 2.018,
+   "predictedFt": 1.608,
+   "anomalyFt": 0.41,
+   "quality": "p"
+  },
+  {
+   "stationId": "8726384",
+   "stationName": "Port Manatee",
+   "coord": [
+    -82.5621,
+    27.6387
+   ],
+   "observedAt": "2026-11-28T03:00:00.000Z",
+   "observedFt": 2.169,
+   "predictedFt": 1.759,
+   "anomalyFt": 0.41,
+   "quality": "p"
+  }
+ ]
+}

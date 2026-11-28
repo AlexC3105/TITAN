@@ -1,0 +1,80 @@
+{
+ "type": "Feature",
+ "geometry": null,
+ "properties": {
+  "units": "us",
+  "generatedAt": "2026-11-27T23:01:01+00:00",
+  "updateTime": "2026-11-27T18:57:29+00:00",
+  "validTimes": "2026-11-27T12:00:00+00:00/P7DT13H",
+  "periods": [
+   {
+    "number": 1,
+    "name": "Tonight",
+    "startTime": "2026-11-27T18:00:00-05:00",
+    "endTime": "2026-11-28T06:00:00-05:00",
+    "isDaytime": false,
+    "temperature": 57,
+    "temperatureUnit": "F",
+    "probabilityOfPrecipitation": {
+     "unitCode": "wmoUnit:percent",
+     "value": 1
+    },
+    "windSpeed": "0 to 5 mph",
+    "windDirection": "NNW",
+    "shortForecast": "Mostly Cloudy",
+    "detailedForecast": "Mostly cloudy, with a low around 57. North northwest wind 0 to 5 mph."
+   },
+   {
+    "number": 2,
+    "name": "Saturday",
+    "startTime": "2026-11-28T06:00:00-05:00",
+    "endTime": "2026-11-28T18:00:00-05:00",
+    "isDaytime": true,
+    "temperature": 67,
+    "temperatureUnit": "F",
+    "probabilityOfPrecipitation": {
+     "unitCode": "wmoUnit:percent",
+     "value": 4
+    },
+    "windSpeed": "1 to 5 mph",
+    "windDirection": "E",
+    "shortForecast": "Cloudy",
+    "detailedForecast": "Cloudy, with a high near 67. East wind 1 to 5 mph."
+   },
+   {
+    "number": 3,
+    "name": "Saturday Night",
+    "startTime": "2026-11-28T18:00:00-05:00",
+    "endTime": "2026-11-29T06:00:00-05:00",
+    "isDaytime": false,
+    "temperature": 58,
+    "temperatureUnit": "F",
+    "probabilityOfPrecipitation": {
+     "unitCode": "wmoUnit:percent",
+     "value": 6
+    },
+    "windSpeed": "2 mph",
+    "windDirection": "ESE",
+    "shortForecast": "Cloudy",
+    "detailedForecast": "Cloudy, with a low around 58. East southeast wind around 2 mph."
+   },
+   {
+    "number": 4,
+    "name": "Sunday",
+    "startTime": "2026-11-29T06:00:00-05:00",
+    "endTime": "2026-11-29T18:00:00-05:00",
+    "isDaytime": true,
+    "temperature": 72,
+    "temperatureUnit": "F",
+    "probabilityOfPrecipitation": {
+     "unitCode": "wmoUnit:percent",
+     "value": 1
+    },
+    "windSpeed": "2 to 6 mph",
+    "windDirection": "SE",
+    "shortForecast": "Cloudy",
+    "detailedForecast": "Cloudy, with a high near 72. Southeast wind 2 to 6 mph."
+   }
+  ]
+ }
+}

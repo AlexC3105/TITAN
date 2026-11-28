@@ -1,0 +1,77 @@
+{
+ "sourceTime": "2026-11-28T02:55:00.000Z",
+ "data": [
+  {
+   "icao": "KTPA",
+   "name": "Tampa International",
+   "coord": [
+    -82.5332,
+    27.9755
+   ],
+   "observedAt": "2026-11-28T02:53:00.000Z",
+   "flightCategory": "VFR",
+   "visibility": "10+ SM",
+   "windDirectionDeg": 0,
+   "windSpeedKt": 0,
+   "windGustKt": null,
+   "ceilingFt": 25000,
+   "rawMetar": "METAR KTPA 280253Z 00000KT 10SM BKN250 16/12 A3013 RMK AO2 SLP202 T01560117 51003",
+   "rawTaf": "TAF KTPA 280259Z 2803/2906 VRB03KT P6SM BKN250 FM281400 03005KT P6SM OVC250 FM281800 23005KT P6SM FEW040 OVC250 FM282200 VRB03KT P6SM OVC250",
+   "tafIssuedAt": "2026-11-28T02:59:00.000Z"
+  },
+  {
+   "icao": "KPIE",
+   "name": "St. Pete-Clearwater International",
+   "coord": [
+    -82.6874,
+    27.9102
+   ],
+   "observedAt": "2026-11-28T02:53:00.000Z",
+   "flightCategory": "VFR",
+   "visibility": "10+ SM",
+   "windDirectionDeg": 0,
+   "windSpeedKt": 0,
+   "windGustKt": null,
+   "ceilingFt": null,
+   "rawMetar": "METAR KPIE 280253Z 00000KT 10SM CLR 15/13 A3013 RMK AO2 SLP201 T01500128 51007",
+   "rawTaf": "TAF KPIE 272320Z 2800/2824 VRB04KT P6SM BKN250 FM281400 04006KT P6SM OVC250 FM281800 05005KT P6SM FEW040 OVC250 FM282200 VRB03KT P6SM OVC250",
+   "tafIssuedAt": "2026-11-27T23:20:00.000Z"
+  },
+  {
+   "icao": "KSPG",
+   "name": "Albert Whitted (St. Petersburg)",
+   "coord": [
+    -82.6274,
+    27.7651
+   ],
+   "observedAt": "2026-11-28T02:53:00.000Z",
+   "flightCategory": "VFR",
+   "visibility": "10+ SM",
+   "windDirectionDeg": 350,
+   "windSpeedKt": 3,
+   "windGustKt": null,
+   "ceilingFt": null,
+   "rawMetar": "METAR KSPG 280253Z AUTO 35003KT 10SM CLR 17/13 A3011 RMK AO2 SLP195 T01720133 51007",
+   "rawTaf": null,
+   "tafIssuedAt": null
+  },
+  {
+   "icao": "KTPF",
+   "name": "Peter O. Knight (Tampa)",
+   "coord": [
+    -82.4487,
+    27.9155
+   ],
+   "observedAt": "2026-11-28T02:55:00.000Z",
+   "flightCategory": "VFR",
+   "visibility": "10+ SM",
+   "windDirectionDeg": 0,
+   "windSpeedKt": 0,
+   "windGustKt": null,
+   "ceilingFt": null,
+   "rawMetar": "METAR KTPF 280255Z AUTO 00000KT 10SM CLR 16/13 A3009 RMK AO2 T01550128 51004 $",
+   "rawTaf": null,
+   "tafIssuedAt": null
+  }
+ ]
+}

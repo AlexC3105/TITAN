@@ -1,0 +1,371 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8b9f86051c1c3cde40eab6224dc78b6f63e57f3.001.1",
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "urn:oid:2.49.0.1.840.0.a8b9f86051c1c3cde40eab6224dc78b6f63e57f3.001.1",
+    "areaDesc": "Lake, FL; Volusia, FL",
+    "geocode": {
+     "SAME": [
+      "012069",
+      "012127"
+     ],
+     "UGC": [
+      "FLC069",
+      "FLC127"
+     ]
+    },
+    "sent": "2026-11-27T20:58:00-05:00",
+    "effective": "2026-11-27T20:58:00-05:00",
+    "onset": "2026-11-27T20:58:00-05:00",
+    "expires": "2026-11-28T11:00:00-05:00",
+    "ends": null,
+    "status": "Actual",
+    "messageType": "Update",
+    "category": "Met",
+    "severity": "Severe",
+    "certainty": "Observed",
+    "urgency": "Immediate",
+    "event": "Flood Warning",
+    "senderName": "NWS Melbourne FL",
+    "headline": "Flood Warning issued November 27 at 8:58PM EST by NWS Melbourne FL",
+    "references": [
+     {
+      "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cac35691580e4ec61cd7e1b2f407994064d1fcfd.001.1",
+      "identifier": "urn:oid:2.49.0.1.840.0.cac35691580e4ec61cd7e1b2f407994064d1fcfd.001.1",
+      "sender": "w-nws.webmaster@noaa.gov",
+      "sent": "2026-11-27T08:41:00-05:00"
+     }
+    ],
+    "web": "http://www.weather.gov"
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa2f56357813a15f2e4e75bc8dad392d99c8858c.001.1",
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "urn:oid:2.49.0.1.840.0.aa2f56357813a15f2e4e75bc8dad392d99c8858c.001.1",
+    "areaDesc": "Lake, FL; Volusia, FL",
+    "geocode": {
+     "SAME": [
+      "012069",
+      "012127"
+     ],
+     "UGC": [
+      "FLC069",
+      "FLC127"
+     ]
+    },
+    "sent": "2026-11-27T20:52:00-05:00",
+    "effective": "2026-11-27T20:52:00-05:00",
+    "onset": "2026-11-27T20:52:00-05:00",
+    "expires": "2026-11-28T11:00:00-05:00",
+    "ends": null,
+    "status": "Actual",
+    "messageType": "Update",
+    "category": "Met",
+    "severity": "Severe",
+    "certainty": "Observed",
+    "urgency": "Immediate",
+    "event": "Flood Warning",
+    "senderName": "NWS Melbourne FL",
+    "headline": "Flood Warning issued November 27 at 8:52PM EST by NWS Melbourne FL",
+    "references": [
+     {
+      "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.56b12d0cc17ae3150726944a5758607b6fc145ed.001.1",
+      "identifier": "urn:oid:2.49.0.1.840.0.56b12d0cc17ae3150726944a5758607b6fc145ed.001.1",
+      "sender": "w-nws.webmaster@noaa.gov",
+      "sent": "2026-11-27T09:04:00-05:00"
+     }
+    ],
+    "web": "http://www.weather.gov"
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e8b2c38c9a84de5cfc4c0a5b88c60847cb878316.001.1",
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "urn:oid:2.49.0.1.840.0.e8b2c38c9a84de5cfc4c0a5b88c60847cb878316.001.1",
+    "areaDesc": "Seminole, FL",
+    "geocode": {
+     "SAME": [
+      "012117"
+     ],
+     "UGC": [
+      "FLC117"
+     ]
+    },
+    "sent": "2026-11-27T20:47:00-05:00",
+    "effective": "2026-11-27T20:47:00-05:00",
+    "onset": "2026-11-27T20:47:00-05:00",
+    "expires": "2026-11-28T11:15:00-05:00",
+    "ends": null,
+    "status": "Actual",
+    "messageType": "Update",
+    "category": "Met",
+    "severity": "Severe",
+    "certainty": "Observed",
+    "urgency": "Immediate",
+    "event": "Flood Warning",
+    "senderName": "NWS Melbourne FL",
+    "headline": "Flood Warning issued November 27 at 8:47PM EST by NWS Melbourne FL",
+    "references": [
+     {
+      "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3bfa11dc453338513b85ad753a7562454ffcee9a.001.1",
+      "identifier": "urn:oid:2.49.0.1.840.0.3bfa11dc453338513b85ad753a7562454ffcee9a.001.1",
+      "sender": "w-nws.webmaster@noaa.gov",
+      "sent": "2026-11-27T08:57:00-05:00"
+     }
+    ],
+    "web": "http://www.weather.gov"
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a5f9e97fe38a8c3c71d27ca91a65b78957bd26d.001.1",
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "urn:oid:2.49.0.1.840.0.2a5f9e97fe38a8c3c71d27ca91a65b78957bd26d.001.1",
+    "areaDesc": "Seminole, FL",
+    "geocode": {
+     "SAME": [
+      "012117"
+     ],
+     "UGC": [
+      "FLC117"
+     ]
+    },
+    "sent": "2026-11-27T20:40:00-05:00",
+    "effective": "2026-11-27T20:40:00-05:00",
+    "onset": "2026-11-27T20:40:00-05:00",
+    "expires": "2026-11-28T11:00:00-05:00",
+    "ends": null,
+    "status": "Actual",
+    "messageType": "Update",
+    "category": "Met",
+    "severity": "Severe",
+    "certainty": "Observed",
+    "urgency": "Immediate",
+    "event": "Flood Warning",
+    "senderName": "NWS Melbourne FL",
+    "headline": "Flood Warning issued November 27 at 8:40PM EST by NWS Melbourne FL",
+    "references": [
+     {
+      "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6af74ba5c327fd1160e38c240e3ec4dd4724b71.001.1",
+      "identifier": "urn:oid:2.49.0.1.840.0.a6af74ba5c327fd1160e38c240e3ec4dd4724b71.001.1",
+      "sender": "w-nws.webmaster@noaa.gov",
+      "sent": "2026-11-27T08:50:00-05:00"
+     }
+    ],
+    "web": "http://www.weather.gov"
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d75fea46564723c3fd166e0f8ad29b4b8dc99c3c.001.1",
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "urn:oid:2.49.0.1.840.0.d75fea46564723c3fd166e0f8ad29b4b8dc99c3c.001.1",
+    "areaDesc": "Brevard, FL",
+    "geocode": {
+     "SAME": [
+      "012009"
+     ],
+     "UGC": [
+      "FLC009"
+     ]
+    },
+    "sent": "2026-11-27T20:34:00-05:00",
+    "effective": "2026-11-27T20:34:00-05:00",
+    "onset": "2026-11-27T20:34:00-05:00",
+    "expires": "2026-11-28T11:15:00-05:00",
+    "ends": null,
+    "status": "Actual",
+    "messageType": "Update",
+    "category": "Met",
+    "severity": "Severe",
+    "certainty": "Observed",
+    "urgency": "Immediate",
+    "event": "Flood Warning",
+    "senderName": "NWS Melbourne FL",
+    "headline": "Flood Warning issued November 27 at 8:34PM EST by NWS Melbourne FL",
+    "references": [
+     {
+      "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3878c7e5dfc91648ac84db49fef0a2c9b1aac48f.001.1",
+      "identifier": "urn:oid:2.49.0.1.840.0.3878c7e5dfc91648ac84db49fef0a2c9b1aac48f.001.1",
+      "sender": "w-nws.webmaster@noaa.gov",
+      "sent": "2026-11-27T08:45:00-05:00"
+     }
+    ],
+    "web": "http://www.weather.gov"
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0f341151fde9dec0e3d90b01a9d0ad80ab0ce95.001.2",
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "urn:oid:2.49.0.1.840.0.c0f341151fde9dec0e3d90b01a9d0ad80ab0ce95.001.2",
+    "areaDesc": "Monroe Upper Keys",
+    "geocode": {
+     "SAME": [
+      "012087"
+     ],
+     "UGC": [
+      "FLZ076"
+     ]
+    },
+    "sent": "2026-11-27T15:47:00-05:00",
+    "effective": "2026-11-27T15:47:00-05:00",
+    "onset": "2026-11-27T15:47:00-05:00",
+    "expires": "2026-11-28T05:00:00-05:00",
+    "ends": "2026-11-28T05:00:00-05:00",
+    "status": "Actual",
+    "messageType": "Alert",
+    "category": "Met",
+    "severity": "Minor",
+    "certainty": "Likely",
+    "urgency": "Expected",
+    "event": "Coastal Flood Statement",
+    "senderName": "NWS Key West FL",
+    "headline": "Coastal Flood Statement issued November 27 at 3:47PM EST until November 28 at 5:00AM EST by NWS Key West FL",
+    "references": [],
+    "web": "http://www.weather.gov"
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0f341151fde9dec0e3d90b01a9d0ad80ab0ce95.002.1",
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "urn:oid:2.49.0.1.840.0.c0f341151fde9dec0e3d90b01a9d0ad80ab0ce95.002.1",
+    "areaDesc": "Monroe Middle Keys; Monroe Lower Keys",
+    "geocode": {
+     "SAME": [
+      "012087"
+     ],
+     "UGC": [
+      "FLZ077",
+      "FLZ078"
+     ]
+    },
+    "sent": "2026-11-27T15:47:00-05:00",
+    "effective": "2026-11-27T15:47:00-05:00",
+    "onset": "2026-11-27T15:47:00-05:00",
+    "expires": "2026-11-28T05:00:00-05:00",
+    "ends": "2026-11-28T05:00:00-05:00",
+    "status": "Actual",
+    "messageType": "Update",
+    "category": "Met",
+    "severity": "Minor",
+    "certainty": "Likely",
+    "urgency": "Expected",
+    "event": "Coastal Flood Statement",
+    "senderName": "NWS Key West FL",
+    "headline": "Coastal Flood Statement issued November 27 at 3:47PM EST until November 28 at 5:00AM EST by NWS Key West FL",
+    "references": [
+     {
+      "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7b71776db8f15ada0259af1cb66766a2cd0888da.002.1",
+      "identifier": "urn:oid:2.49.0.1.840.0.7b71776db8f15ada0259af1cb66766a2cd0888da.002.1",
+      "sender": "w-nws.webmaster@noaa.gov",
+      "sent": "2026-11-27T10:47:00-05:00"
+     }
+    ],
+    "web": "http://www.weather.gov"
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.83f5acc18025c7265f20936f527f7ba627f75470.002.1",
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "urn:oid:2.49.0.1.840.0.83f5acc18025c7265f20936f527f7ba627f75470.002.1",
+    "areaDesc": "Inland Flagler; Eastern Putnam",
+    "geocode": {
+     "SAME": [
+      "012035",
+      "012107"
+     ],
+     "UGC": [
+      "FLZ038",
+      "FLZ137"
+     ]
+    },
+    "sent": "2026-11-27T12:29:00-05:00",
+    "effective": "2026-11-27T12:29:00-05:00",
+    "onset": "2026-11-27T12:29:00-05:00",
+    "expires": "2026-11-28T04:00:00-05:00",
+    "ends": "2026-11-28T10:00:00-05:00",
+    "status": "Actual",
+    "messageType": "Update",
+    "category": "Met",
+    "severity": "Severe",
+    "certainty": "Likely",
+    "urgency": "Expected",
+    "event": "Coastal Flood Warning",
+    "senderName": "NWS Jacksonville FL",
+    "headline": "Coastal Flood Warning issued November 27 at 12:29PM EST until November 28 at 10:00AM EST by NWS Jacksonville FL",
+    "references": [
+     {
+      "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4e7911818a1fd623ea81ad8f3dc2682de47e23d4.005.1",
+      "identifier": "urn:oid:2.49.0.1.840.0.4e7911818a1fd623ea81ad8f3dc2682de47e23d4.005.1",
+      "sender": "w-nws.webmaster@noaa.gov",
+      "sent": "2026-11-26T19:02:00-05:00"
+     }
+    ],
+    "web": "http://www.weather.gov"
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c7d6d3f6b096ab57b12d0f4e085bf625e30b0ae.001.1",
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "id": "urn:oid:2.49.0.1.840.0.0c7d6d3f6b096ab57b12d0f4e085bf625e30b0ae.001.1",
+    "areaDesc": "South Walton; Coastal Bay; Coastal Gulf; Coastal Franklin",
+    "geocode": {
+     "SAME": [
+      "012131",
+      "012005",
+      "012045",
+      "012037"
+     ],
+     "UGC": [
+      "FLZ108",
+      "FLZ112",
+      "FLZ114",
+      "FLZ115"
+     ]
+    },
+    "sent": "2026-11-27T02:59:00-05:00",
+    "effective": "2026-11-27T02:59:00-05:00",
+    "onset": "2026-11-27T02:59:00-05:00",
+    "expires": "2026-11-28T03:00:00-05:00",
+    "ends": "2026-11-28T03:00:00-05:00",
+    "status": "Actual",
+    "messageType": "Update",
+    "category": "Met",
+    "severity": "Moderate",
+    "certainty": "Likely",
+    "urgency": "Expected",
+    "event": "Rip Current Statement",
+    "senderName": "NWS Tallahassee FL",
+    "headline": "Rip Current Statement issued November 27 at 2:59AM EST until November 28 at 3:00AM EST by NWS Tallahassee FL",
+    "references": [
+     {
+      "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b11157bc38df7e7bd9ffea0efabb33ded8203c42.001.1",
+      "identifier": "urn:oid:2.49.0.1.840.0.b11157bc38df7e7bd9ffea0efabb33ded8203c42.001.1",
+      "sender": "w-nws.webmaster@noaa.gov",
+      "sent": "2026-11-26T02:14:00-05:00"
+     }
+    ],
+    "web": "http://www.weather.gov"
+   }
+  }
+ ]
+}

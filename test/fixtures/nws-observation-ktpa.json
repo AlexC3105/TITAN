@@ -1,0 +1,59 @@
+{
+ "type": "Feature",
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -82.53,
+   27.97
+  ]
+ },
+ "properties": {
+  "@id": "https://api.weather.gov/stations/KTPA/observations/2026-11-28T02:15:00+00:00",
+  "station": "https://api.weather.gov/stations/KTPA",
+  "stationId": "KTPA",
+  "stationName": "Tampa, Tampa International Airport",
+  "timestamp": "2026-11-28T02:15:00+00:00",
+  "textDescription": "Clear",
+  "temperature": {
+   "unitCode": "wmoUnit:degC",
+   "value": 16,
+   "qualityControl": "V"
+  },
+  "dewpoint": {
+   "unitCode": "wmoUnit:degC",
+   "value": 12,
+   "qualityControl": "V"
+  },
+  "windDirection": {
+   "unitCode": "wmoUnit:degree_(angle)",
+   "value": 20,
+   "qualityControl": "V"
+  },
+  "windSpeed": {
+   "unitCode": "wmoUnit:km_h-1",
+   "value": 5.544,
+   "qualityControl": "V"
+  },
+  "windGust": {
+   "unitCode": "wmoUnit:km_h-1",
+   "value": null,
+   "qualityControl": "Z"
+  },
+  "barometricPressure": {
+   "unitCode": "wmoUnit:Pa",
+   "value": 101998.03,
+   "qualityControl": "V"
+  },
+  "visibility": {
+   "unitCode": "wmoUnit:m",
+   "value": 16093.44,
+   "qualityControl": "C"
+  },
+  "relativeHumidity": {
+   "unitCode": "wmoUnit:percent",
+   "value": 77.155040268598,
+   "qualityControl": "V"
+  },
+  "rawMessage": ""
+ }
+}

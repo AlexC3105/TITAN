@@ -1,0 +1,32 @@
+[
+ {
+  "id": "al082026",
+  "name": "Hanna",
+  "classification": "TS",
+  "coord": [
+   -43.9,
+   33.5
+  ],
+  "intensityKt": 35.0,
+  "pressureMb": 1006.0,
+  "movementDirDeg": 120,
+  "movementSpeedMph": 5,
+  "lastUpdate": "2026-09-30T09:00:00.000Z",
+  "advisoryNumber": "008"
+ },
+ {
+  "id": "ep172026",
+  "name": "Polo",
+  "classification": "PTC",
+  "coord": [
+   -108,
+   30.5
+  ],
+  "intensityKt": 30.0,
+  "pressureMb": 996.0,
+  "movementDirDeg": 40,
+  "movementSpeedMph": 23,
+  "lastUpdate": "2026-09-30T03:00:00.000Z",
+  "advisoryNumber": "038"
+ }
+]
